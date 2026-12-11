@@ -70,3 +70,10 @@ Mais do que construir aplicações, quero aprender a pensar como desenvolvedor: 
 
 Cada projeto será mais um passo na construção da minha experiência profissional.
 
+---
+
+Desenvolvido por **Remilson Santos**.
+
+[GitHub](https://github.com/RemilsonSantos) | [LinkedIn](https://www.linkedin.com/in/remilson-santos)
+| [Gmail](mailto:fbsanttoz@gmail.com?subject=Oportunidade%20de%20Contato&body=Olá,%20Remilson!%0A%0AEncontrei%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar%20com%20você.%0A%0AAtenciosamente,">)
+
